@@ -1,0 +1,43 @@
+{
+  "name": "pi-agent-skill-eval",
+  "version": "0.1.0",
+  "description": "End-to-end skill evaluation with Pi Coding Agent SDK and Langfuse.",
+  "scripts": {
+    "eval": "tsx src/runner.ts",
+    "smoke:agent": "tsx src/test-agent.ts",
+    "dataset:sync": "tsx \"src/Dataset Manage/sync-dataset.ts\"",
+    "dataset:export": "tsx \"src/Dataset Manage/export-dataset.ts\"",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "agent-skills",
+    "agent-evaluation",
+    "pi-coding-agent",
+    "langfuse",
+    "observability"
+  ],
+  "license": "MIT",
+  "type": "module",
+  "dependencies": {
+    "@earendil-works/pi-agent-core": "1.5.2",
+    "@earendil-works/pi-ai": "1.5.2",
+    "@earendil-works/pi-coding-agent": "1.5.2",
+    "@langfuse/client": "^6.2.0",
+    "@langfuse/otel": "^6.2.0",
+    "@langfuse/tracing": "^6.2.0",
+    "@opentelemetry/api": "^1.9.1",
+    "@opentelemetry/sdk-node": "^0.223.2",
+    "csv-parse": "^7.0.3",
+    "dotenv": "^18.0.10",
+    "exceljs": "^4.4.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  },
+  "private": true,
+  "engines": {
+    "node": ">=22.19.0"
+  }
+}

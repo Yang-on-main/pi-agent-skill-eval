@@ -1,0 +1,20 @@
+# Dependencies
+node_modules/
+
+# Experiment outputs
+outputs/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+
+# Build outputs
+dist/
+
+# Python cache
+__pycache__/
+*.pyc
