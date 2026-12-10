@@ -94,3 +94,9 @@ This repository vendors selected files from [SionVerhoef/twincat-st](https://git
 ## License
 
 The evaluation code, documentation, and included dataset are available under the [MIT License](LICENSE). Vendored files under `skills/twincat-st/` retain their upstream license terms.
+
+## Author & Contact
+
+I'm [Alfabete-spec](https://github.com/Alfabete-spec). I build tools for Agent evaluation and observability, with a focus on Skill evaluation, reproducible experiments, and execution tracing.
+
+Email [yangzhen_0528@163.com](mailto:yangzhen_0528@163.com).
